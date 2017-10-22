@@ -6,6 +6,7 @@ Firlib (Fannys irlib) is a GUI-wrapper for [irlib](https://github.com/njwilson23
 
 ## Prerequisites
 In order to use Firlib you need:
+  - macOS 10.13 or above.
   - Python with the [following](https://github.com/njwilson23/irlib/blob/master/README.md#dependencies) modules installed. 
   - A fully working [irlib](https://github.com/njwilson23/irlib/) installation. Please follow this [tutorial](https://github.com/njwilson23/irlib/blob/master/doc/doc_tutorial.rst) and make sure try every step in the terminal before using Firlib.
 
